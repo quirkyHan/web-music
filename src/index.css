@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-bg: #0a0a0a;
+  --color-bg-shade: #1d1d1d;
+  --color-card: #151515;
+  --color-brand: #2f3bff;
+  --color-income: #3ddc6b;
+  --color-expense: #ff5a5f;
+  --color-edit: #f5c518;
+  --color-muted: #a3a3a3;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: var(--font-sans);
+}
+
+:root{
+  margin: 0;
+  padding: 0;
+}

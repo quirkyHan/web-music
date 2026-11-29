@@ -1,17 +1,23 @@
+import { NavLink } from 'react-router-dom'
 import SearchBar from './Search.jsx'
 
-function Navbar (){
+function Navbar({query, setQuery}) {
     return (
-        <nav className="flex gap-4 px-8 py-2 justify-between items-center bg-bg-shade">
-            <div id="logo">
-                <h1>Playlist Wibu</h1>
-            </div>
-            <div id="search-bar">
-               <SearchBar/>
-            </div>
-            <div id="nav-content" className="flex gap-1">
-                <p>Favourites</p>
-                <p>💖</p>
+        <nav>
+            <div className="flex items-center justify-between gap-4 py-3 mx-auto max-w-7xl">
+                <div id="logo" className="flex gap-8">
+                    <NavLink to="/" className="text-xl font-bold">
+                        MyMusic
+                    </NavLink>
+
+                    <SearchBar query={query} setQuery={setQuery} />
+                </div>
+
+                <div id="nav-content" className="flex items-center gap-4">
+                    <NavLink to="/favorite">
+                        Favorite
+                    </NavLink>
+                </div>
             </div>
         </nav>
     )
